@@ -1,0 +1,26 @@
+:root{color-scheme:dark;--dark:#1d1430;--plum:#3b2d61;--paper:#fff3e2;--soft:#d9cdea;--sun:#ffb35c}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+html,body{height:100%}
+body{margin:0;overflow:hidden;background:var(--dark);color:var(--paper);font:16px/1.5 Figtree,system-ui,sans-serif}
+button,h1,h2,#say b,#bubble,.btn{font-family:"Pixelify Sans",monospace}
+canvas{display:block;image-rendering:pixelated;outline:0;touch-action:none}
+button,.btn{display:inline-block;min-height:44px;padding:8px 16px;border:3px solid var(--dark);background:var(--plum);color:var(--paper);font-size:18px;cursor:pointer;text-decoration:none}
+button:hover,.btn:hover{background:#523f85}
+.btn.main{background:var(--sun);color:var(--dark)}.btn.main:hover{background:#ffc885}
+:is(button,a):focus-visible{outline:3px solid var(--sun);outline-offset:2px}
+#hud{position:fixed;inset:12px 12px auto;display:flex;justify-content:space-between;gap:8px;pointer-events:none}
+#hud button{pointer-events:auto;white-space:nowrap}#hud span{display:flex;gap:8px}
+#say{position:fixed;bottom:18px;left:50%;transform:translateX(-50%);width:min(520px,calc(100% - 24px));padding:12px 18px;background:var(--paper);color:var(--dark);border:4px solid var(--dark)}
+#say.card{background:var(--sun)}#say b{font-size:22px;line-height:1.2}#say p{margin:2px 0 0}
+#bubble{position:fixed;left:0;top:0;padding:4px 12px;background:var(--paper);color:var(--dark);border:3px solid var(--dark);font-size:18px;white-space:nowrap;pointer-events:none}
+#pad{position:fixed;inset:auto 12px 16px;display:none;gap:10px;user-select:none;-webkit-user-select:none}
+#pad i{flex:1}#pad button{min-width:64px;min-height:64px;touch-action:none;opacity:.92}
+@media(pointer:coarse){#pad{display:flex}#say{bottom:auto;top:70px}}
+#shade{position:fixed;inset:0;display:grid;place-items:center;padding:12px;background:#120b20cc;overflow:auto}
+#panel{width:min(680px,100%);padding:24px;background:var(--plum);border:4px solid var(--sun);outline:0}
+h1{font-size:34px;line-height:1.05;margin:0 0 12px}h2{font-size:22px;line-height:1.2;margin:0}
+#panel p{margin:4px 0 0;color:var(--soft)}#panel article{padding:14px 0;border-top:2px solid #5d4a92}
+.row{display:flex;flex-wrap:wrap;gap:10px;margin:12px 0}.locked h2{opacity:.65}
+#closeBtn{margin-top:12px}
+@media(max-width:480px){#hud button{font-size:15px;padding:6px 8px}#panel{padding:18px}}

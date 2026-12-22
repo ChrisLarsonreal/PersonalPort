@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Chris Larson</title>
+<meta name="claude:search" content="Chris Larson's personal portfolio, playable as a pixel art platformer. Run through a sunset map, earn cards by bonking blocks, kicking a field goal, playing notes and bouncing off a drum, and enter a cave to Project Cove for links to projects.">
+<meta name="description" content="Chris Larson's portfolio, as a small platformer.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@500;700&family=Figtree:wght@400;600&display=swap">
+<link rel="stylesheet" href="style.css">
+</head><body>
+<canvas id="game" tabindex="0" aria-label="Platformer game. Use the See everything button for a plain version."></canvas>
+<div id="hud">
+  <button id="cardsBtn">Cards <b id="count">0/5</b></button>
+  <span><button id="allBtn">See everything</button><button id="muteBtn" aria-pressed="false">Sound on</button></span>
+</div>
+<div id="say" role="status" hidden><b></b><p></p></div>
+<div id="bubble" hidden></div>
+<div id="pad"><button data-k="left" aria-label="Left">◀</button><button data-k="right" aria-label="Right">▶</button><i></i><button data-k="use">Use</button><button data-k="jump">Jump</button></div>
+<div id="shade" hidden><div id="panel" role="dialog" aria-modal="true" aria-labelledby="ptitle" tabindex="-1"><h1 id="ptitle"></h1><div id="pbody"></div><button id="closeBtn">Back to the game</button></div></div>
+<noscript>This site is a game and needs JavaScript. My projects: <a href="https://github.com/ChrisLarsonreal">github.com/ChrisLarsonreal</a></noscript>
+<script src="js/content.js"></script>
+<script src="js/hero-data.js"></script>
+<script src="js/art.js"></script>
+<script src="js/game.js"></script>
+</body></html>
