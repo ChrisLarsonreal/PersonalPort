@@ -64,7 +64,7 @@ function drawOver() {
   for (let i = 0; i < 46; i++) { const x = 790 + noise(i) * 172, y = GY - 6 - noise(i + 50) * 55; rect(c, '#54476f', x, y, 8, 3); rect(c, '#8070a0', x, y - 1, 6, 1); }
   disc(c, OUT, 880, GY - 28, 31); rect(c, OUT, 849, GY - 28, 62, 28); disc(c, '#4a3d66', 880, GY - 28, 29); rect(c, '#4a3d66', 851, GY - 28, 58, 28);
   disc(c, '#120c22', 880, GY - 26, 23); rect(c, '#120c22', 857, GY - 26, 46, 26); disc(c, '#1b2a4e', 880, GY - 18, 13); rect(c, '#1b2a4e', 867, GY - 18, 26, 18);
-  const w = textW('PROJECT COVE') + 14; box(c, '#a8623f', 880 - w / 2, GY - 92, w, 13); rect(c, '#d08a55', 880 - w / 2, GY - 92, w, 2); text(c, '#ffe9c4', 'PROJECT COVE', 880 - (w - 14) / 2, GY - 87);
+  const w = textW('PROJECT COVE') + 14; box(c, '#a8623f', 880 - w / 2, GY - 92, w, 13); rect(c, '#d08a55', 880 - w / 2, GY - 92, w, 2); text(c, '#ffe9c4', 'PROJECT COVE', Math.round(880 - (w - 14) / 2), GY - 87);
   [[842, '#6be4ff'], [918, '#c48bff']].forEach(([x, q]) => { rect(c, OUT, x - 5, GY - 15, 10, 15); rect(c, q, x - 4, GY - 14, 8, 14); rect(c, '#fff', x - 3, GY - 12, 2, 8); });
   // football field
   rect(c, '#4c9a4e', 1150, GY, 390, 6); for (let x = 1160; x < 1540; x += 30) rect(c, '#fff', x, GY, 2, 6);
